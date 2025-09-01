@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HTML portfolio example</title>
+</head>
+<body >  
+    <!--header  -->
+    <header>
+        <h2 id="name"> <u>Pragati Randive</u></h2>
+        <p>Aspiring Web Developer</p>
+    </header>
+
+    <main>
+        <section >
+            <h2 class="info">About Me</h2>
+            <p>Hello! My name is <strong>Pragati Randive</strong>. I am passionate about 
+            <em>Web Development</em>, Machine Learning and creating meaningful projects. 
+            You can connect with me on 
+            <a  href="linkedin" target="_blank">LinkedIn</a></p>
+        </section>
+
+        <article id="projects">
+            <h2 class="info">Projects</h2>
+            <p>Here are some of my recent projects:</p>
+            <ul>
+                <li><a href="#">Online Auction System (MERN Stack)</a></li>
+                <li><a href="#">Stock Market Prediction (Python, ML)</a></li>
+            </ul>
+        </article>
+        
+        <section id="Skills">
+            <h2 class="info">Skills</h2>
+        <table border="1">
+            <thead>
+            <tr>
+                <th>Technology</th>
+                <th>Level</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>HTML5, CSS3, JS</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>MERN Stack</td>
+                <td>Intermediate</td>
+            </tr>
+            <tr>
+                <td>Machine Learning</td>
+                <td>Intermediate</td>
+            </tr>
+            </tbody>
+        </table>
+        </section>
+    
+         <!-- FORM FOR CONTACT -->
+        <section id="contact">
+        <h2 class="info" >Contact Me</h2>
+        <form action="/submit" method="post" id="form">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="fullname" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="subject">Subject:</label><br>
+            <input type="text" id="subject" name="subject"><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="3"></textarea><br><br>
+
+            <button type="submit">Send</button>
+        </form>
+        </section>
+    
+    </main>
+
+    <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Pragati Randive | All Rights Reserved</p>
+  </footer>
+    
+</body>
+</html>

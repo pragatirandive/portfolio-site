@@ -1,0 +1,24 @@
+body{
+    background-color: #f0ffff;
+    font-family: arial;
+    margin: 0px;
+}
+
+#name{
+    color: blue;
+    font-size: 30px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+#form{
+    background-color: bisque;
+    width: 50%;
+}
+.info{
+    color: blueviolet;
+    text-decoration: underline;
+}
+button {
+    background-color: rgb(115, 115, 200);
+    color: white;
+}
